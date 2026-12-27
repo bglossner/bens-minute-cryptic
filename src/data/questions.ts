@@ -1,0 +1,207 @@
+import type { Question } from '../types/question';
+
+/* export const questions: Question[] = [
+  {
+    id: 1,
+    clue: 'Bum cracks extremely soapy and fresh',
+    indicators: ['cracks', 'extremely'],
+    fodder: ['Bum', 'soapy'],
+    definition: ['fresh'],
+    answer: 'sassy',
+  },
+]; */
+
+export const questions: Question[] = [
+  // Photo 1
+  {
+    id: 1,
+    clue: "Fast-moving waters are not odd at my workplace",
+    indicators: [],
+    fodder: ["Fast-moving waters", "not odd"],
+    definition: ['my workplace'],
+    answer: 'rapid seven',
+  },
+  {
+    id: 2,
+    clue: "Digits strike a pose",
+    indicators: [],
+    fodder: ["Digits", "strike"],
+    definition: ['a pose'],
+    answer: 'handstand',
+  },
+  {
+    id: 3,
+    clue: "In regard to volunteer setbacks, they become a decision-maker",
+    indicators: ['setbacks'],
+    fodder: ["regard", "to volunteer"],
+    definition: ['they become a decision-maker'],
+    answer: 'voter',
+  },
+  {
+    id: 4,
+    clue: "She turns away sex after regency bans cyan symbols from one of her least favorite expressions?",
+    indicators: ['turns away', "after", "bans"],
+    fodder: ["sex", "regency", "cyan"],
+    definition: ['one of her least favorite expressions'],
+    answer: 'regexes',
+  },
+  {
+    id: 5,
+    clue: "She loves the constitution of smothering",
+    indicators: ['constitution'],
+    fodder: ["smothering"],
+    definition: ['She loves'],
+    answer: 'mother',
+  },
+  {
+    id: 6,
+    clue: "Sharting loss to cause formation of words",
+    indicators: ['Sharting'],
+    fodder: ["loss", "cause"],
+    definition: ['formation of words'],
+    answer: 'clause',
+  },
+  {
+    id: 7,
+    clue: "Eyed plates exercise to get stronger",
+    indicators: [],
+    fodder: ["Eyed", "plates"],
+    definition: ['exercise to get stronger'],
+    answer: 'pilates',
+  },
+  {
+    id: 8,
+    clue: "Rock hurler is my captain?",
+    indicators: [],
+    fodder: [],
+    definition: ['Rock hurler', 'captain'],
+    answer: 'skipper',
+  },
+  // Photo 2
+  {
+    id: 9,
+    clue: "Seniors sparkles once joined by him and me",
+    indicators: ['once joined by'],
+    fodder: ["Seniors", "him and me"],
+    definition: ['sparkles'],
+    answer: 'shimmers',
+  },
+  {
+    id: 10,
+    clue: "River Crossers Banks of Louisville leaves starts of letters off because it now prepends universal blood donation",
+    indicators: ['Banks', 'leaves', 'starts', 'prepends'],
+    fodder: ["Louisville", "letters", 'universal blood donation'],
+    definition: ['River Crossers'],
+    answer: 'otters',
+  },
+  {
+    id: 11,
+    clue: "The beginnings of the end meet pluralities of speed",
+    indicators: ['beginnings of'],
+    fodder: ["the end meet pluralities of"],
+    definition: ['speed'],
+    answer: 'tempo',
+  },
+  {
+    id: 12,
+    clue: "Pizzazz in the form of oven-roasted homestyle cheesy triangle?",
+    indicators: ['in the form of'],
+    fodder: ["oven-roasted homestyle cheesy triangle"],
+    definition: ['Pizzazz'],
+    answer: 'style',
+  },
+  {
+    id: 13,
+    clue: "Move it far away from a base or someone might trip on it?",
+    indicators: [],
+    fodder: [],
+    definition: ['Move it far away from a base', 'someone might trip on it'],
+    answer: 'acid',
+  },
+  {
+    id: 14,
+    clue: "Quiet first the inner voice, Shush. Eye on the fish food",
+    indicators: ['Quiet', 'first', 'inner', 'voice'],
+    fodder: ['the', 'Shush', "Eye"],
+    definition: ['fish food'],
+    answer: 'sushi',
+  },
+  {
+    id: 15,
+    clue: "1/2 10 □d: in the grate twitter downfall without hydrogen",
+    indicators: ['without'],
+    fodder: ['10', '□', 'in the grate', 'twitter downfall', "hydrogen"],
+    definition: ['1/2 10 □d'],
+    answer: 'integrate x',
+  },
+  {
+    id: 16,
+    clue: "The amount of damages from yelling d/dx (x) from extols",
+    indicators: ['yelling', 'd/dx'],
+    fodder: ['x', 'extols'],
+    definition: ['The amount of damages'],
+    answer: 'tolls',
+  },
+
+  // Photo 3
+  {
+    id: 17,
+    clue: "Middle of prefrontal cortex's planning pleads the fifths in face of website",
+    indicators: ['Middle of', 'the fifths'],
+    fodder: ['prefrontal', 'cortex\'s planning pleads'],
+    definition: ['face of website'],
+    answer: 'frontend',
+  },
+  {
+    id: 18,
+    clue: "Front-load 1000mg to sub-4 marathon split to be in consistent system of form and structure?",
+    indicators: ['Front-load', 'sub-4', 'split'],
+    fodder: ['1000mg', 'marathon'],
+    definition: ['consistent system of form and structure'],
+    answer: 'grammar',
+  },
+  {
+    id: 19,
+    clue: "Ash providing sun cover spews randomly atop Germany",
+    indicators: ['spews', 'randomly', 'atop'],
+    fodder: ['Ash', 'Germany'],
+    definition: ['providing sun cover'],
+    answer: 'shade',
+  },
+  {
+    id: 20,
+    clue: "Cast line with pig meat, it hurts to pull",
+    indicators: ['Cast'],
+    fodder: ['line', 'pig meat'],
+    definition: ['it hurts to pull'],
+    answer: 'hamstring',
+  },
+  {
+    id: 21,
+    clue: "Cast singular our after ham to connect patella and glute",
+    indicators: ['Cast', 'after'],
+    fodder: ['singular our', 'ham'],
+    definition: ['connect patella and glute'],
+    answer: 'hammy',
+  },
+  {
+    id: 22,
+    clue: "Shoulder burden whisper causes citrus taste to fizzle from Italian soda liquor?",
+    indicators: ['whisper', 'fizzle from'],
+    fodder: ['citrus taste', 'Italian soda liquor'],
+    definition: ['Shoulder burden'],
+    answer: 'cello',
+  },
+  {
+    id: 23,
+    clue: 'Type "easy" between first and last four frames of rendering of nervous hookup spot',
+    indicators: ['Type', 'between first and last four frames of'],
+    fodder: ['"easy"', 'rendering of nervous'],
+    definition: ['hookup spot'],
+    answer: 'rendezvous',
+  }
+];
+
+export function getQuestionById(id: number): Question | undefined {
+  return questions.find((q) => q.id === id);
+}
